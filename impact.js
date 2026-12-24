@@ -5,10 +5,6 @@ export default function Impact() {
     <>
       <Navbar />
       <h1>Impact</h1>
-      <ul>
-        <li>$10M+ Capital Deployed</li>
-        <li>1,000+ Jobs Created</li>
-      </ul>
     </>
   );
 }

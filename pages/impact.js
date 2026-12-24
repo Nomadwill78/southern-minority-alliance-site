@@ -7,12 +7,6 @@ export default function Impact() {
       <Navbar />
       <section className="section container">
         <h1>Our Impact</h1>
-        <ul>
-          <li>$10M+ Capital Deployed</li>
-          <li>1,000+ Jobs Created</li>
-          <li>500+ Businesses Supported</li>
-          <li>200+ Learners Trained</li>
-        </ul>
         <Image
           src="/impact.png"
           alt="Community impact"

@@ -18,24 +18,6 @@ export default function Home() {
           <Card title="Policy & Advocacy" text="Driving systemic economic change." />
         </div>
       </section>
-
-      <section className="section container">
-        <h2>Impact</h2>
-        <div className="metrics">
-          <div>
-            <h2>$10M+</h2>
-            <p>Capital Deployed</p>
-          </div>
-          <div>
-            <h2>1,000+</h2>
-            <p>Jobs Created</p>
-          </div>
-          <div>
-            <h2>500+</h2>
-            <p>Businesses Supported</p>
-          </div>
-        </div>
-      </section>
     </>
   );
 }

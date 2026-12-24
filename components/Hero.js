@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import Image from 'next/image';
 
 export default function Hero() {
@@ -8,7 +9,7 @@ export default function Hero() {
         <p>
           Access capital, workforce training, and pathways to long-term economic mobility.
         </p>
-        <a href="/learners" className="primary">Apply Now</a>
+        <Link href="/learners" className="primary">Apply Now</Link>
       </div>
       <Image
         src="/hero.png"

@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import Navbar from '../components/Navbar';
 import Head from 'next/head';
 import styles from '../styles/PriorityCompass.module.css';
@@ -83,9 +84,9 @@ export default function PriorityCompass() {
             to programs that close the wealth gap for good.
           </p>
           <div className={styles.ctaButtons}>
-            <a href="/businesses" className={styles.primaryBtn}>Support for Businesses</a>
-            <a href="/learners" className={styles.secondaryBtn}>Tech Bootcamp for Learners</a>
-            <a href="/contact" className={styles.secondaryBtn}>Partner With Us</a>
+            <Link href="/businesses" className={styles.primaryBtn}>Support for Businesses</Link>
+            <Link href="/learners" className={styles.secondaryBtn}>Tech Bootcamp for Learners</Link>
+            <Link href="/contact" className={styles.secondaryBtn}>Partner With Us</Link>
           </div>
         </section>
       </main>
